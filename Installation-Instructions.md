@@ -11,6 +11,8 @@ First, [Install Docker](<https://docs.docker.com/engine/install/>).
 
 Then, run the server:
 ```
+git clone https://github.com/interalliancegc/wikiraces
+cd wikiraces
 # to build for the first time
 docker compose up
 # to detach output for deployment on server
@@ -23,25 +25,7 @@ docker compose down
 
 For other installation options, see the guide in the Wiki.
 
-## Running Wiki Races
 
-## For Development
-
-If you're developing this application locally, and you want to restart the server any time you make edits to a file, then you should use:
-```bash
-npm run-script dev-run
-```
-
-Overall, take a look through `package.json` and see if any of the scripts there seem useful to you.
-
-## In Production
-Run `npm install` in the project directory to install the dependencies.
-
-Run `npm run-script test` to run the test suites.
-
-Run `npm run-script run` to host the site for testing.
-
-On the actual server, use pm2 to start the server with `npm run-script prod-run`
 
 ---
 
