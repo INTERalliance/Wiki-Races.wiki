@@ -10,7 +10,7 @@ A reverse proxy is also recommended, as the default configuration is to start on
 First, [Install Docker](<https://docs.docker.com/engine/install/>).
 
 Then, download and run the server:
-```
+```bash
 git clone https://github.com/interalliancegc/wikiraces
 cd wikiraces
 # to build for the first time
@@ -30,7 +30,7 @@ For other installation options, see the guide in the Wiki.
 ---
 
 ## Example Apache configuration.
-```
+```apache
 <VirtualHost *:80>
         ServerName wiki-races.interalliance.org
 
