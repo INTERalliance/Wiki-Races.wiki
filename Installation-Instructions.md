@@ -29,10 +29,22 @@ For other installation options, see the guide in the Wiki.
 
 ---
 
-## Example Apache configuration.
+## Reverse-Proxy configuration.
+TechOlympics 2024 used this Apache configuration file to send traffic from wiki-races.interalliance.org to the Docker container. [Apache](https://httpd.apache.org/docs/current/install.html) must be installed to use this, alongside the mod_proxy plugin.
+
+### Installing Apache on Ubuntu Server
+```bash
+sudo apt install apache2
+sudo service apache2 start
+sudo a2enmod proxy
+sudo a2enmod proxy_http
+sudo nano /etc/apache2/wiki.conf
+```
+
+### wiki.conf Configuration File
 ```apache
 <VirtualHost *:80>
-        ServerName wiki-races.interalliance.org
+        ServerName wiki-races.example.org
 
         ServerAdmin webmaster@localhost
         ProxyPass / http://localhost:8443/
