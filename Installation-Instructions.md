@@ -9,7 +9,7 @@ A reverse proxy is also recommended, as the default configuration is to start on
 
 First, [Install Docker](<https://docs.docker.com/engine/install/>).
 
-Then, run the server:
+Then, download and run the server:
 ```
 git clone https://github.com/interalliancegc/wikiraces
 cd wikiraces
