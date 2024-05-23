@@ -36,7 +36,9 @@ pm2 stop wikiRaces
 ```
 
 ### Fedora Linux 37
-```
+```bash
+# If build and other necessary tools are not installed (such as literally running this in a Docker application):
+# sudo dnf install git make automake gcc gcc-c++ kernel-devel npm
 git clone https://github.com/interalliancegc/wikiraces
 cd wikiraces
 npm install
