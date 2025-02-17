@@ -3,7 +3,7 @@
 Wiki Races is intended to be run on a Linux system.
 It has been proven to work on Ubuntu Server 20.04.2 and 22.04.1, as well as Fedora 37 and 40.
 
-A reverse proxy is also recommended, as the default configuration is to start on port 8443.
+A [reverse proxy](https://github.com/INTERalliance/WikiRaces/wiki/Proxy-Examples) is also recommended, as the default configuration is to start on port 8443.
 
 ## Installing Wiki Races with Docker (Recommended)
 
