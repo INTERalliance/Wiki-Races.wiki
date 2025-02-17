@@ -1,4 +1,4 @@
-A proxy allows for for your webserver to run more than just Wiki Races. The official competition uses a proxy to allow `wiki-races.interalliance.org` on port 443 to redirect to port 8443 on whatever server is used that year. An example Apache configuration for this setup is below.
+A proxy allows for for your webserver to run more than just Wiki Races. The official competition uses a proxy to allow `wiki-races.interalliance.org` on port 443 to redirect to port 8443 (HTTPS) on whatever server is used that year. An example Apache configuration for this setup is below.
 
 # Apache
 ```apache
